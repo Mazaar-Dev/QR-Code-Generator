@@ -1,0 +1,8 @@
+in the terminal
+
+install
+npm i inquirer
+npm i qr-image
+
+run
+node index.js
